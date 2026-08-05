@@ -3,8 +3,8 @@ import { defineConfig } from 'drizzle-kit';
 export default defineConfig({
   schema: './src/db/schema.ts',
   out: './drizzle',
-  dialect: 'mysql',
+  driver: 'mysql2',
   dbCredentials: {
-    url: process.env.DATABASE_URL || 'mysql://root:password@localhost:3306/vibe_db',
+    uri: process.env.DATABASE_URL || 'mysql://root:@localhost:3306/vibe_coding',
   },
 });
